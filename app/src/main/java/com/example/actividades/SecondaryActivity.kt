@@ -27,9 +27,18 @@ class SecondaryActivity : AppCompatActivity() {
         }
         val bundle = intent.extras
 
-        binding.tvwName.text = bundle?.getString("USER_NAME")
-        binding.tvwName.text = bundle?.getInt("USER_AGE").toString()
-        binding.tvwName.text = bundle?.getBoolean("IS_STUDENT").toString()
+        val  miHeroe = bundle?.getParcelable<Heroe>("USER_HEROE")
+
+
+        binding.tvwName.text = miHeroe?.nombre
+
+
+
+
+
+        //binding.tvwName.text = bundle?.getString("USER_NAME")
+        //binding.textEdad.text = bundle?.getInt("USER_AGE").toString()
+        //binding.textEstudiante.text = bundle?.getBoolean("IS_STUDENT").toString()
 
     }
 

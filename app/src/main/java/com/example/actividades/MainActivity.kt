@@ -31,11 +31,14 @@ class MainActivity : AppCompatActivity() {
 
         binding.btnSend.setOnClickListener {
 
+            val miHeroe = Heroe("Guts", nivel = 1)
             val bundle = Bundle().apply{
 
                 putString("USER_NAME",binding.textName.text.toString())
-                putInt("USER_AGE",50)
+                putInt("USER_AGE",32)
                 putBoolean("IS_STUDENT", true)
+
+                putParcelable("USER_HEROE", miHeroe)
 
             }
 
